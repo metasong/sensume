@@ -3,6 +3,160 @@
 	"shard": 2,
 	"docs": [
 		{
+			"title": "Weird JS",
+			"summary": "",
+			"imageData": "",
+			"id": 211,
+			"createDate": "2026-12-18T14:56:50.000Z",
+			"updateDate": "2026-12-18T14:56:50.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"javascript",
+				"Knowledge Share"
+			],
+			"subPage": [
+				277,
+				240
+			],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "MemorizedCompute Pattern",
+			"summary": "",
+			"imageData": "",
+			"contentId": "4063412ffffe76ff0f46f947b0b190fddc931d44",
+			"contentSha": "6a067a2ca27161069b4d96140b6d16da245f9a3f",
+			"createDate": "2026-12-18T14:56:48.000Z",
+			"updateDate": "2026-12-18T14:56:48.000Z",
+			"id": 210,
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.1.0",
+			"tag": [
+				"pattern"
+			],
+			"enable": [
+				"toc"
+			],
+			"format": "md"
+		},
+		{
+			"title": "Feynman Technique",
+			"summary": "summery",
+			"imageData": "",
+			"contentId": "a50d2b09a0e7dd2f7ccce371edbfe0ccdf7b0de3",
+			"format": "md",
+			"id": 209,
+			"isDeleted": false,
+			"tag": [],
+			"updateDate": "2026-12-18T14:56:45.000Z",
+			"createDate": "2026-12-18T14:56:45.000Z"
+		},
+		{
+			"title": "cs2310- python numpy",
+			"summary": "",
+			"imageData": "",
+			"contentId": "ca03f93ac5b95d514d64a2a48b9b67608235b018",
+			"contentSha": "17d8ea8349d27352000bba6d0af959515db157eb",
+			"createDate": "2026-12-18T14:56:43.000Z",
+			"updateDate": "2026-12-18T14:56:43.000Z",
+			"id": 208,
+			"isDeleted": false,
+			"format": "md",
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "ML Resources",
+			"summary": "summery",
+			"imageData": "",
+			"id": 207,
+			"createDate": "2026-12-18T14:56:40.000Z",
+			"updateDate": "2026-12-18T14:56:40.000Z",
+			"contentSha": "cb12b48bd623db4caa9f7cc057753a5ab99a25c1",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Debounce",
+			"summary": "",
+			"imageData": "https://raw.githubusercontent.com/metasong/iam-data/master/documents/206/image/20230425T153155956Z-image.png",
+			"id": 206,
+			"createDate": "2026-12-18T14:56:38.000Z",
+			"updateDate": "2026-12-18T14:56:38.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"C#",
+				"javascript",
+				"Knowledge Share",
+				"RX"
+			],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "AI",
+			"summary": "",
+			"imageData": "",
+			"id": 205,
+			"createDate": "2026-12-18T14:56:35.000Z",
+			"updateDate": "2026-12-18T14:56:35.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"AI"
+			],
+			"subPage": [
+				271,
+				204
+			],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "AI UI",
+			"summary": "",
+			"imageData": "",
+			"id": 204,
+			"createDate": "2026-12-18T14:56:32.000Z",
+			"updateDate": "2026-12-18T14:56:32.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"AI"
+			],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
 			"title": "Angular takeUntilDestroyed",
 			"summary": "",
 			"imageData": "",
