@@ -491,6 +491,23 @@
 			]
 		},
 		{
+			"title": "Debug C Project",
+			"summary": "",
+			"imageData": "",
+			"id": 173,
+			"createDate": "2026-12-18T14:54:39.000Z",
+			"updateDate": "2026-12-18T14:54:39.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
 			"title": "LR Parser",
 			"summary": "",
 			"imageData": "",
