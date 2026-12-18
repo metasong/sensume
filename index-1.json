@@ -3,6 +3,158 @@
 	"shard": 1,
 	"docs": [
 		{
+			"title": "design patterns",
+			"summary": "complex",
+			"imageData": "https://upload.wikimedia.org/wikipedia/commons/a/aa/W3sDesign_Abstract_Factory_Design_Pattern_UML.jpg",
+			"id": 191,
+			"createDate": "2026-12-18T14:55:47.000Z",
+			"updateDate": "2026-12-18T14:55:47.000Z",
+			"contentSha": "d9ff79bf976f768398edb903d8c46283e587f0ea",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"pattern"
+			],
+			"enable": [
+				"toc"
+			],
+			"subPage": [
+				192
+			]
+		},
+		{
+			"title": "markdown vs asciiDoc",
+			"summary": "",
+			"imageData": "",
+			"id": 190,
+			"createDate": "2026-12-18T14:55:43.000Z",
+			"updateDate": "2026-12-18T14:55:43.000Z",
+			"contentSha": "208bf6ff1235e9ac2815cd0803fd555ee94955cd",
+			"format": "md",
+			"isDeleted": false,
+			"tags": [],
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "AI Numpy",
+			"summary": "",
+			"imageData": "",
+			"id": 189,
+			"createDate": "2026-12-18T14:55:40.000Z",
+			"updateDate": "2026-12-18T14:55:40.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"AI"
+			],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Optimization",
+			"summary": "",
+			"imageData": "https://raw.githubusercontent.com/metasong/iam-data/master/documents/188/image/20230606T223110648Z-image.png",
+			"id": 188,
+			"createDate": "2026-12-18T14:55:37.000Z",
+			"updateDate": "2026-12-18T14:55:37.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Singular Value Decomposition - SVD",
+			"summary": "",
+			"imageData": "",
+			"id": 187,
+			"createDate": "2026-12-18T14:55:34.000Z",
+			"updateDate": "2026-12-18T14:55:34.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"AI"
+			],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "SVG",
+			"summary": "",
+			"imageData": "",
+			"id": 186,
+			"createDate": "2026-12-18T14:55:32.000Z",
+			"updateDate": "2026-12-18T14:55:32.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "MathML",
+			"summary": "",
+			"imageData": "",
+			"id": 185,
+			"createDate": "2026-12-18T14:55:29.000Z",
+			"updateDate": "2026-12-18T14:55:29.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"math"
+			],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "S language design",
+			"summary": " nested ",
+			"imageData": "",
+			"id": 184,
+			"createDate": "2026-12-18T14:55:26.000Z",
+			"updateDate": "2026-12-18T14:55:26.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"S-Lang"
+			],
+			"subPage": [
+				181
+			],
+			"enable": [
+				"toc"
+			]
+		},
+		{
 			"title": "CSS",
 			"summary": "summery",
 			"imageData": "",
