@@ -3,6 +3,141 @@
 	"shard": 1,
 	"docs": [
 		{
+			"title": "Perceptron",
+			"summary": "",
+			"imageData": "https://raw.githubusercontent.com/metasong/iam-data/master/documents/198/image/20230602T213923666Z-image.png",
+			"id": 198,
+			"createDate": "2026-12-18T14:56:12.000Z",
+			"updateDate": "2026-12-18T14:56:12.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"AI"
+			],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "RNN and LSTM",
+			"summary": "",
+			"imageData": "https://raw.githubusercontent.com/metasong/iam-data/master/documents/197/image/20230605T190617534Z-image.png",
+			"id": 197,
+			"createDate": "2026-12-18T14:56:06.000Z",
+			"updateDate": "2026-12-18T14:56:06.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"AI"
+			],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "AI CNN (Vision)",
+			"summary": "",
+			"imageData": "https://raw.githubusercontent.com/metasong/iam-data/master/documents/196/image/20230606T164250731Z-image.png",
+			"id": 196,
+			"createDate": "2026-12-18T14:56:03.000Z",
+			"updateDate": "2026-12-18T14:56:03.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"AI"
+			],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "AI Generitive",
+			"summary": "",
+			"imageData": "https://raw.githubusercontent.com/metasong/iam-data/master/documents/195/image/20230606T173326781Z-image.png",
+			"id": 195,
+			"createDate": "2026-12-18T14:56:00.000Z",
+			"updateDate": "2026-12-18T14:56:00.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"AI"
+			],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Angular ng-template, ng-container and ngTemplateOutlet - The Complete Guide To Angular Templates",
+			"summary": "",
+			"imageData": "",
+			"contentId": "016f5c3fe885a86f0c06e2cd1d30394a09b4331e",
+			"createDate": "2026-12-18T14:55:57.000Z",
+			"updateDate": "2026-12-18T14:55:57.000Z",
+			"isDeleted": false,
+			"id": 194,
+			"tag": [
+				"Angular"
+			],
+			"format": "md",
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "AI Classification",
+			"summary": " 32 ",
+			"imageData": "https://raw.githubusercontent.com/metasong/iam-data/master/documents/193/image/20230606T193326650Z-image.png",
+			"id": 193,
+			"createDate": "2026-12-18T14:55:54.000Z",
+			"updateDate": "2026-12-18T14:55:54.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"AI"
+			],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Undo Token Pattern",
+			"summary": "",
+			"imageData": "https://svgsilh.com/svg/2056977.svg",
+			"contentId": "7494402711e3746b31bac61c8d4757949f63809d",
+			"createDate": "2026-12-18T14:55:50.000Z",
+			"updateDate": "2026-12-18T14:55:50.000Z",
+			"isDeleted": false,
+			"id": 192,
+			"tag": [
+				"pattern"
+			],
+			"format": "md",
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
 			"title": "design patterns",
 			"summary": "complex",
 			"imageData": "https://upload.wikimedia.org/wikipedia/commons/a/aa/W3sDesign_Abstract_Factory_Design_Pattern_UML.jpg",
