@@ -1256,29 +1256,6 @@
 			"format": "md"
 		},
 		{
-			"title": "",
-			"summary": "",
-			"imageData": "",
-			"id": 119,
-			"isDeleted": true,
-			"tag": [],
-			"updateDate": "2026-12-18T14:51:07.000Z",
-			"createDate": "2026-12-18T14:51:05.000Z",
-			"format": "md"
-		},
-		{
-			"title": "Title",
-			"summary": "summery",
-			"imageData": "",
-			"contentId": "13aa69059c5913072a89b19b0d6a7f42be7b2dbd",
-			"id": 118,
-			"isDeleted": true,
-			"tag": [],
-			"updateDate": "2026-12-18T14:51:02.000Z",
-			"createDate": "2026-12-18T14:51:01.000Z",
-			"format": "md"
-		},
-		{
 			"title": "Title",
 			"summary": "summery",
 			"imageData": "",
