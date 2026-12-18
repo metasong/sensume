@@ -1,0 +1,63 @@
+{
+	"version": 1,
+	"shard": 2,
+	"docs": [
+		{
+			"title": "Angular takeUntilDestroyed",
+			"summary": "",
+			"imageData": "",
+			"id": 203,
+			"createDate": "2026-12-18T14:56:30.000Z",
+			"updateDate": "2026-12-18T14:56:30.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"Angular"
+			],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "JS Prototype Chain",
+			"summary": " `function` object and its `prototype` object, ",
+			"imageData": "",
+			"id": 202,
+			"createDate": "2026-12-18T14:56:26.000Z",
+			"updateDate": "2026-12-18T14:56:26.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"javascript"
+			],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "JS Insert Implementation",
+			"summary": "",
+			"imageData": "",
+			"id": 201,
+			"createDate": "2026-12-18T14:56:23.000Z",
+			"updateDate": "2026-12-18T14:56:23.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"javascript"
+			],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		}
+	]
+}

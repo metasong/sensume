@@ -3,6 +3,46 @@
 	"shard": 1,
 	"docs": [
 		{
+			"title": "AI Backpropagation",
+			"summary": " d) = d ",
+			"imageData": "https://raw.githubusercontent.com/metasong/iam-data/master/documents/200/image/20230602T184704495Z-image.png",
+			"id": 200,
+			"createDate": "2026-12-18T14:56:21.000Z",
+			"updateDate": "2026-12-18T14:56:21.000Z",
+			"format": "md",
+			"isDeleted": false,
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"tag": [
+				"AI"
+			],
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
+			"title": "Async & Performance Chapter 4 - Generators",
+			"summary": "could be omitted",
+			"imageData": "",
+			"contentId": "84e62976831cc6298621396cbde49edc5363c42e",
+			"contentSha": "5c42c6cb07e3e44303eafc0ed0a516f3765ed589",
+			"createDate": "2026-12-18T14:56:17.000Z",
+			"updateDate": "2026-12-18T14:56:17.000Z",
+			"id": 199,
+			"isDeleted": false,
+			"format": "md",
+			"tag": [
+				"javascript"
+			],
+			"author": "Jason Song <metaseed@gmail.com>",
+			"version": "1.0.0",
+			"subPage": [],
+			"enable": [
+				"toc"
+			]
+		},
+		{
 			"title": "Perceptron",
 			"summary": "",
 			"imageData": "https://raw.githubusercontent.com/metasong/iam-data/master/documents/198/image/20230602T213923666Z-image.png",
